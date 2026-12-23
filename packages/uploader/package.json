@@ -8,10 +8,11 @@
   "homepage": "https://media-uploader.moksedul.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hellokit/media-uploader.moksedul.com.git"
+    "url": "git+https://github.com/heymoksedul/media-uploader.git",
+    "directory": "packages/uploader"
   },
   "bugs": {
-    "url": "https://github.com/hellokit/media-uploader.moksedul.com/issues"
+    "url": "https://github.com/heymoksedul/media-uploader/issues"
   },
   "keywords": [
     "media-uploader",
